@@ -81,46 +81,40 @@ A student passionate about programming, technology, and data.
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:8B0000,100:080808&height=100&section=header&text=PYTHON%20PROJECTS&fontSize=32&fontColor=FFD700&animation=fadeIn" width="100%" alt="Python Projects banner"/>
 
 <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects">
-<img src="https://img.shields.io/badge/PYTHON_PROJECTS-080808?style=for-the-badge&logo=python&logoColor=FFD700" alt="Python Projects repository"/>
+<img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-080808?style=for-the-badge&logo=github&logoColor=FFD700" alt="View all Python projects"/>
 </a>
 
 </div>
 
-### 🟢 Beginner
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🟢 Beginner</h3>
+      <ul>
+        <li><a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/1.%20Calculator.py">Calculator</a></li>
+        <li><a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/2.%20No%20guessing.py">Number Guessing Game</a></li>
+        <li><a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/3.Quiz.py">Python Quiz</a></li>
+        <li><a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/4.%20D%20%26%20T.py">Date and Time</a></li>
+        <li><a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/5.%20Todo%20List.py">Todo List</a></li>
+      </ul>
+    </td>
 
-| Project |
-|:---|
-| [Calculator](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/1.%20Calculator.py) |
-| [Number Guessing Game](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/2.%20No%20guessing.py) |
-| [Python Quiz](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/3.Quiz.py) |
-| [Date and Time](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/4.%20D%20%26%20T.py) |
-| [Todo List](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/5.%20Todo%20List.py) |
+    <td width="50%" valign="top">
+      <h3 align="center">🟡 Intermediate</h3>
+      <ul>
+        <li><a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/6.%20Search%20%26%20sort.py">Search and Sort</a></li>
+        <li><a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/7.%20Regular%20Exp.py">Regular Expressions</a></li>
+        <li><a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/8.%20Generators.py">Generators</a></li>
+        <li><a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/9.%20Decorators.py">Decorators</a></li>
+        <li><a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/10.%20Stack%20and%20queue.py">Stack and Queue</a></li>
+        <li><a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/11.%20Json.py">JSON</a></li>
+      </ul>
+    </td>
+  </tr>
 
-### 🟡 Intermediate
-
-| Project |
-|:---|
-| [Search and Sort](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/6.%20Search%20%26%20sort.py) |
-| [Regular Expressions](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/7.%20Regular%20Exp.py) |
-| [Generators](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/8.%20Generators.py) |
-| [Decorators](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/9.%20Decorators.py) |
-| [Stack and Queue](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/10.%20Stack%20and%20queue.py) |
-| [JSON](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/11.%20Json.py) |
-
-### 🔴 Advanced
-
-| Project |
-|:---|
-| [Book Management](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/12.%20Book-Management.py) |
-| [Contact Management](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/13.%20Contact-Manage.py) |
-| [Banking Management System](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/14.%20Banking-Management-System.py) |
-| [Expense Tracker](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/15.%20Expense-Tracker.py) |
-| [Quiz Management](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/16.%20Quiz-Manage.py) |
-| [File Organizer](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/17.%20File-Organizer.py) |
-| [Password Management](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/18.%20Password-Manage.py) |
-
-<sub>Password Management is a practice demo. Do not enter real passwords.</sub>
-
+  <tr>
+    <td colspan="2">
+      
 ---
 
 <div align="center">
