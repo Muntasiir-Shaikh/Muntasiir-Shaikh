@@ -114,7 +114,26 @@ A student passionate about programming, technology, and data.
 
   <tr>
     <td colspan="2">
-      
+      <h3 align="center">🔴 Advanced</h3>
+      <p align="center">
+        <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/12.%20Book-Management.py">📚 Book Management</a>
+        &nbsp; • &nbsp;
+        <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/13.%20Contact-Manage.py">📇 Contact Management</a>
+        &nbsp; • &nbsp;
+        <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/14.%20Banking-Management-System.py">🏦 Banking Management</a>
+        <br/><br/>
+        <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/15.%20Expense-Tracker.py">💰 Expense Tracker</a>
+        &nbsp; • &nbsp;
+        <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/16.%20Quiz-Manage.py">📝 Quiz Management</a>
+        &nbsp; • &nbsp;
+        <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/17.%20File-Organizer.py">📁 File Organizer</a>
+        &nbsp; • &nbsp;
+        <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/18.%20Password-Manage.py">🔐 Password Management</a>
+      </p>
+      <p align="center"><sub>Password Management is a practice demo. Don’t enter real passwords.</sub></p>
+    </td>
+  </tr>
+</table>
 ---
 
 <div align="center">
