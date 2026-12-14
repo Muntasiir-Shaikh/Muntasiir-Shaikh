@@ -39,16 +39,14 @@ A student passionate about programming, technology, and data.
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:8B0000,100:080808&height=100&section=header&text=TECH%20ARSENAL&fontSize=35&fontColor=FFD700&animation=fadeIn" width="100%" alt="Tech Arsenal banner"/>
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:8B0000,100:080808&height=100&section=header&text=TECH%20ARSENAL&fontSize=35&fontColor=FFD700&animation=fadeIn" width="100%" alt="Tech Arsenal banner"/>
-
 <p align="center">
-💻 <img src="https://img.shields.io/badge/PROGRAMMING_LANGUAGES-8B0000?style=for-the-badge&labelColor=080808&logo=python&logoColor=FFD700" alt="Programming Languages"/>
+<img src="https://img.shields.io/badge/PROGRAMMING_LANGUAGES-8B0000?style=for-the-badge&labelColor=080808&logo=python&logoColor=FFD700" alt="Programming Languages 💻"/>
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=python,c,cpp,java,php,js,powershell&theme=dark&perline=7" alt="Python, C, C++, Java, PHP, JavaScript, and PowerShell"/>
 </p>
 
 <p align="center">
-🗄️ <img src="https://img.shields.io/badge/DATABASES-8B0000?style=for-the-badge&labelColor=080808&logo=mysql&logoColor=FFD700" alt="Databases"/>
+<img src="https://img.shields.io/badge/DATABASES-8B0000?style=for-the-badge&labelColor=080808&logo=mysql&logoColor=FFD700" alt="Databases 🗄️"/>
 <br/><br/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 &nbsp;
@@ -56,7 +54,7 @@ A student passionate about programming, technology, and data.
 </p>
 
 <p align="center">
-📊 <img src="https://img.shields.io/badge/DATA_SCIENCE_%26_ANALYTICS-8B0000?style=for-the-badge&labelColor=080808&logo=numpy&logoColor=FFD700" alt="Data Science and Analytics"/>
+<img src="https://img.shields.io/badge/DATA_SCIENCE_%26_ANALYTICS-8B0000?style=for-the-badge&labelColor=080808&logo=numpy&logoColor=FFD700" alt="Data Science and Analytics 📊"/>
 <br/><br/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
 &nbsp;
@@ -70,13 +68,13 @@ A student passionate about programming, technology, and data.
 </p>
 
 <p align="center">
-🌐 <img src="https://img.shields.io/badge/WEB_DEVELOPMENT-8B0000?style=for-the-badge&labelColor=080808&logo=angular&logoColor=FFD700" alt="Web Development"/>
+<img src="https://img.shields.io/badge/WEB_DEVELOPMENT-8B0000?style=for-the-badge&labelColor=080808&logo=angular&logoColor=FFD700" alt="Web Development 🌐"/>
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=html,css,angular&theme=dark" alt="HTML, CSS, and AngularJS"/>
 </p>
 
 <p align="center">
-🛠️ <img src="https://img.shields.io/badge/TOOLS_%26_PLATFORMS-8B0000?style=for-the-badge&labelColor=080808&logo=github&logoColor=FFD700" alt="Tools and Platforms"/>
+<img src="https://img.shields.io/badge/TOOLS_%26_PLATFORMS-8B0000?style=for-the-badge&labelColor=080808&logo=github&logoColor=FFD700" alt="Tools and Platforms 🛠️"/>
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,pycharm&theme=dark" alt="Linux, Git, GitHub, VS Code, and PyCharm"/>
 </p>
