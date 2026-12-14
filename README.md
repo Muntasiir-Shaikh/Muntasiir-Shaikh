@@ -55,9 +55,6 @@ A student passionate about programming, technology, and data.
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
 &nbsp;
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"/>
-
-<br/><br/>
-
 <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" height="45" alt="Power BI"/>
 &nbsp;&nbsp;
 <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" height="45" alt="Microsoft Excel"/>
@@ -71,6 +68,7 @@ A student passionate about programming, technology, and data.
 <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,pycharm&theme=dark" alt="Linux, Git, GitHub, VS Code, and PyCharm"/>
 
 </div>
+
 ---
 <div align="center">
 
