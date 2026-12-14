@@ -38,42 +38,39 @@ A student passionate about programming, technology, and data.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:8B0000,100:080808&height=100&section=header&text=TECH%20ARSENAL&fontSize=35&fontColor=FFD700&animation=fadeIn" width="100%" alt="Tech Arsenal banner"/>
 
-### 💻 Languages Used in Learning-Code
+💻 Programming Languages
 
-<a href="https://github.com/Muntasiir-Shaikh/Learning-Code">
 <img src="https://skillicons.dev/icons?i=python,c,cpp,java,php,js,powershell&theme=dark&perline=7" alt="Python, C, C++, Java, PHP, JavaScript, and PowerShell"/>
-</a>
 
-### 🌐 Web Technologies
+🗄️ Databases
+
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+&nbsp;
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+
+📊 Data Science & Analytics
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+&nbsp;
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+&nbsp;
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"/>
+
+<br/><br/>
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" height="45" alt="Power BI"/>
+&nbsp;&nbsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" height="45" alt="Microsoft Excel"/>
+
+🌐 Web Development
 
 <img src="https://skillicons.dev/icons?i=html,css,angular&theme=dark" alt="HTML, CSS, and AngularJS"/>
 
-<sub>AngularJS is a web framework used in the Learning-Code repository.</sub>
-
-### 📊 Data Science & Analytics
-
-<p align="center">
-  <img src="https://cdn.simpleicons.org/mysql/4479A1" height="45" alt="MySQL"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1" height="45" alt="PostgreSQL"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"/>
-  <br/><br/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" height="45" alt="Power BI"/>
-  &nbsp;&nbsp;
-  <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" height="45" alt="Microsoft Excel"/>
-</p>
-
-### 🛠️ Tools & Platforms
+🛠️ Tools & Platforms
 
 <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,pycharm&theme=dark" alt="Linux, Git, GitHub, VS Code, and PyCharm"/>
 
 </div>
-
 ---
 <div align="center">
 
