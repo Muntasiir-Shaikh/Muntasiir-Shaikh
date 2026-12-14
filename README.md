@@ -75,47 +75,28 @@ A student passionate about programming, technology, and data.
 </div>
 
 ---
-<table>
-  <tr>
-    <td align="left" valign="top" width="50%">
-      <h3 align="center">🟢 Beginner</h3>
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/1.%20Calculator.py">Calculator</a><br>
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/2.%20No%20guessing.py">Number Guessing Game</a><br>
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/3.Quiz.py">Python Quiz</a><br>
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/4.%20D%20%26%20T.py">Date and Time</a><br>
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/5.%20Todo%20List.py">Todo List</a>
-    </td>
-    <td align="left" valign="top" width="50%">
-      <h3 align="center">🟡 Intermediate</h3>
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/6.%20Search%20%26%20sort.py">Search and Sort</a><br>
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/7.%20Regular%20Exp.py">Regular Expressions</a><br>
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/8.%20Generators.py">Generators</a><br>
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/9.%20Decorators.py">Decorators</a><br>
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/10.%20Stack%20and%20queue.py">Stack and Queue</a><br>
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/11.%20Json.py">JSON</a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <h3>🔴 Advanced</h3>
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/12.%20Book-Management.py">Book Management</a>
-      &nbsp; • &nbsp;
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/13.%20Contact-Manage.py">Contact Management</a>
-      &nbsp; • &nbsp;
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/14.%20Banking-Management-System.py">Banking Management</a>
-      <br><br>
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/15.%20Expense-Tracker.py">Expense Tracker</a>
-      &nbsp; • &nbsp;
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/16.%20Quiz-Manage.py">Quiz Management</a>
-      &nbsp; • &nbsp;
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/17.%20File-Organizer.py">File Organizer</a>
-      &nbsp; • &nbsp;
-      <a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/18.%20Password-Manage.py">Password Management</a>
-      <br><br>
-      <sub>Password Management is a practice demo. Don’t enter real passwords.</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:8B0000,100:080808&height=100&section=header&text=PYTHON%20PROJECTS&fontSize=32&fontColor=FFD700&animation=fadeIn" width="100%" alt="Python Projects banner"/>
+
+<a href="https://github.com/Muntasiir-Shaikh/Intermediate-python-projects">
+<img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-080808?style=for-the-badge&logo=github&logoColor=FFD700" alt="View all Python projects"/>
+</a>
+
+</div>
+\<div align="center">
+
+## 🐍 Python Projects
+
+\<a href="[https://github.com/Muntasiir-Shaikh/Intermediate-python-projects](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects)">
+\<img src="[https://img.shields.io/badge/VIEW_ALL_PROJECTS-080808?style=for-the-badge&logo=github&logoColor=FFD700](https://img.shields.io/badge/VIEW_ALL_PROJECTS-080808?style=for-the-badge\&logo=github\&logoColor=FFD700)" alt="View all projects"/>
+\</a>
+
+\</div>
+
+|                                                                                                                                                                                                                                                                                                                                                                                                     🟢 Beginner                                                                                                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       🟡 Intermediate                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                🔴 Advanced                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| :-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+| 🧮 [**Calculator**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/1.%20Calculator.py)<br>Quick arithmetic<br><br>🎯 [**Number Guessing**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/2.%20No%20guessing.py)<br>Guess the hidden number<br><br>📝 [**Python Quiz**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/3.Quiz.py)<br>Test Python basics<br><br>🕒 [**Date & Time**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/4.%20D%20%26%20T.py)<br>Show date and time<br><br>✅ [**Todo List**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/1.%20Beginner/5.%20Todo%20List.py)<br>Keep track of tasks | 🔎 [**Search & Sort**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/6.%20Search%20%26%20sort.py)<br>Find and arrange values<br><br>🧩 [**Regular Expressions**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/7.%20Regular%20Exp.py)<br>Match text patterns<br><br>🔄 [**Generators**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/8.%20Generators.py)<br>Produce values step by step<br><br>⚙️ [**Decorators**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/9.%20Decorators.py)<br>Python function practice<br><br>📚 [**Stack & Queue**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/10.%20Stack%20and%20queue.py)<br>Explore LIFO and FIFO<br><br>📄 [**JSON**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/2.%20Intermediate/11.%20Json.py)<br>Read and save JSON data | 📚 [**Book Management**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/12.%20Book-Management.py)<br>Search and issue books<br><br>👥 [**Contact Management**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/13.%20Contact-Manage.py)<br>Store and find contacts<br><br>🏦 [**Banking System**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/14.%20Banking-Management-System.py)<br>Simulate account activity<br><br>💰 [**Expense Tracker**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/15.%20Expense-Tracker.py)<br>Record and total expenses<br><br>🧠 [**Quiz Management**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/16.%20Quiz-Manage.py)<br>Answer questions and score<br><br>🗂️ [**File Organizer**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/17.%20File-Organizer.py)<br>Sort files into folders<br><br>🔐 [**Password Manager**](https://github.com/Muntasiir-Shaikh/Intermediate-python-projects/blob/main/3.%20Advanced/18.%20Password-Manage.py)<br>Practice account storage |
 
 ---
 
