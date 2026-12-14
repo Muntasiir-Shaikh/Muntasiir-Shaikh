@@ -37,39 +37,52 @@ A student passionate about programming, technology, and data.
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:8B0000,100:080808&height=100&section=header&text=TECH%20ARSENAL&fontSize=35&fontColor=FFD700&animation=fadeIn" width="100%" alt="Tech Arsenal banner"/>
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:8B0000,100:080808&height=58&section=header&text=%F0%9F%92%BB%20PROGRAMMING%20LANGUAGES&fontSize=22&fontColor=FFD700&animation=fadeIn" width="75%" alt="💻 Programming Languages"/>
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:8B0000,100:080808&height=100&section=header&text=TECH%20ARSENAL&fontSize=35&fontColor=FFD700&animation=fadeIn" width="100%" alt="Tech Arsenal banner"/>
+
+<p align="center">
+💻 <img src="https://img.shields.io/badge/PROGRAMMING_LANGUAGES-8B0000?style=for-the-badge&labelColor=080808&logo=python&logoColor=FFD700" alt="Programming Languages"/>
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=python,c,cpp,java,php,js,powershell&theme=dark&perline=7" alt="Python, C, C++, Java, PHP, JavaScript, and PowerShell"/>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:8B0000,100:080808&height=58&section=header&text=%F0%9F%97%84%EF%B8%8F%20DATABASES&fontSize=22&fontColor=FFD700&animation=fadeIn" width="75%" alt="🗄️ Databases"/>
-
+<p align="center">
+🗄️ <img src="https://img.shields.io/badge/DATABASES-8B0000?style=for-the-badge&labelColor=080808&logo=mysql&logoColor=FFD700" alt="Databases"/>
+<br/><br/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 &nbsp;
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:8B0000,100:080808&height=58&section=header&text=%F0%9F%93%8A%20DATA%20SCIENCE%20%26%20ANALYTICS&fontSize=22&fontColor=FFD700&animation=fadeIn" width="75%" alt="📊 Data Science and Analytics"/>
-
+<p align="center">
+📊 <img src="https://img.shields.io/badge/DATA_SCIENCE_%26_ANALYTICS-8B0000?style=for-the-badge&labelColor=080808&logo=numpy&logoColor=FFD700" alt="Data Science and Analytics"/>
+<br/><br/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
 &nbsp;
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
 &nbsp;
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"/>
-
 <br/><br/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
+&nbsp;
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+</p>
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" height="45" alt="Power BI"/>
-&nbsp;&nbsp;
-<img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" height="45" alt="Microsoft Excel"/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:8B0000,100:080808&height=58&section=header&text=%F0%9F%8C%90%20WEB%20DEVELOPMENT&fontSize=22&fontColor=FFD700&animation=fadeIn" width="75%" alt="🌐 Web Development"/>
-
+<p align="center">
+🌐 <img src="https://img.shields.io/badge/WEB_DEVELOPMENT-8B0000?style=for-the-badge&labelColor=080808&logo=angular&logoColor=FFD700" alt="Web Development"/>
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=html,css,angular&theme=dark" alt="HTML, CSS, and AngularJS"/>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:8B0000,100:080808&height=58&section=header&text=%F0%9F%9B%A0%EF%B8%8F%20TOOLS%20%26%20PLATFORMS&fontSize=22&fontColor=FFD700&animation=fadeIn" width="75%" alt="🛠️ Tools and Platforms"/>
-
+<p align="center">
+🛠️ <img src="https://img.shields.io/badge/TOOLS_%26_PLATFORMS-8B0000?style=for-the-badge&labelColor=080808&logo=github&logoColor=FFD700" alt="Tools and Platforms"/>
+<br/><br/>
 <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,pycharm&theme=dark" alt="Linux, Git, GitHub, VS Code, and PyCharm"/>
+</p>
 
 </div>
+
 ---
 <div align="center">
 
