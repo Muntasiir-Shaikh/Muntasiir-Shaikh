@@ -44,13 +44,12 @@ A student passionate about programming, technology, and data.
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=python,c,cpp,java,php,js,powershell&theme=dark&perline=7" alt="Python, C, C++, Java, PHP, JavaScript, and PowerShell"/>
 </p>
-
 <p align="center">
 <img src="https://img.shields.io/badge/DATABASES-8B0000?style=for-the-badge&labelColor=080808&logo=mysql&logoColor=FFD700" alt="Databases 🗄️"/>
 <br/><br/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-&nbsp;
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://cdn.simpleicons.org/mysql/4479A1" height="45" alt="MySQL"/>
+&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/postgresql/4169E1" height="45" alt="PostgreSQL"/>
 </p>
 
 <p align="center">
@@ -62,9 +61,9 @@ A student passionate about programming, technology, and data.
 &nbsp;
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib"/>
 <br/><br/>
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
-&nbsp;
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" height="45" alt="Power BI"/>
+&nbsp;&nbsp;
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Microsoft_Excel_2013-2019_logo.svg" height="45" alt="Excel"/>
 </p>
 
 <p align="center">
