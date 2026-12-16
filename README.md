@@ -18,9 +18,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,50:8B0000,100:080808&height=100&section=header&text=ABOUT%20ME&fontSize=35&fontColor=FFD700&animation=fadeIn" width="100%" alt="About Me banner"/>
 
-<img src="https://img.shields.io/badge/Hey! I'm Muntasiir Shaikh.-8B0000?style=for-the-badge&labelColor=080808&logo=python&logoColor=FFD700" alt="Hey! I'm Muntasiir Shaikh."/>
-
-**Hey! I'm Muntasiir Shaikh.**
+<img src="https://img.shields.io/badge/Hey! I'm Muntasiir Shaikh.-8B0000?style=for-the-badge&labelColor=080808" alt="Hey! I'm Muntasiir Shaikh."/>
 
 A student passionate about programming, technology, and data.
 
