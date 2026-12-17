@@ -1,5 +1,9 @@
 <div align="center">
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:8B0000,100:FFD700&height=220&section=header&text=MUNTASIIR%20SHAIKH&fontSize=42&fontColor=FFD700&fontAlignY=38&desc=Python%20Developer%20%7C%20Aspiring%20Data%20Scientist&descAlignY=58&descSize=16&descColor=FFD700" width="100%" alt="Muntasiir Shaikh profile banner"/>
+
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:8B0000,100:FFD700&height=220&section=header&text=MUNTASIIR%20SHAIKH&fontSize=42&fontColor=FFD700&fontAlignY=38&desc=Python%20Developer%20%7C%20Aspiring%20Data%20Scientist&descAlignY=58&descSize=16&descColor=FFD700" width="100%" alt="Muntasiir Shaikh profile banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=650&lines=Python+Developer+in+Progress;Aspiring+Data+Scientist;Exploring+AI+%26+Machine+Learning;Learn+%7C+Build+%7C+Improve;Dreaming+of+IIT+Bombay" alt="Profile introduction animation"/>
